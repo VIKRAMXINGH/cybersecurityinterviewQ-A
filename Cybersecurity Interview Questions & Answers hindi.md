@@ -28,7 +28,6 @@ flowchart TB
 - **Confidentiality:** Protects information from unauthorized access.
 - **Integrity:** Ensures information remains accurate and unchanged.
 - **Availability:** Ensures information is accessible when required.
-```
 
 ### 1. Confidentiality
 Confidentiality ensures that sensitive information can only be accessed by authorized users.
