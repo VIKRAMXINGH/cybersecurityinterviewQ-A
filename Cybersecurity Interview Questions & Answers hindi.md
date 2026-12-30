@@ -14,7 +14,6 @@ The CIA Triad is a fundamental cybersecurity model designed to protect data and 
 CIA stands for:
 
 
-## CIA Triad – Information Security
 
 ```mermaid
 flowchart TB
@@ -26,9 +25,6 @@ flowchart TB
     style B fill:#16a34a,color:#ffffff,stroke:#15803d
     style C fill:#dc2626,color:#ffffff,stroke:#b91c1c
 ```
-
-### Three Core Principles
-
 - **Confidentiality:** Protects information from unauthorized access.
 - **Integrity:** Ensures information remains accurate and unchanged.
 - **Availability:** Ensures information is accessible when required.
